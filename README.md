@@ -1,4 +1,4 @@
-# Privacy Policy – Talk to Me 
+# Privacy Policy – Talk to Me AAC
 
 **Last updated: November 2025**
 
