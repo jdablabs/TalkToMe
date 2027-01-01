@@ -24,5 +24,7 @@ Questions? Email: jdablabs@gmail.com
 
 ---
 
+Terms of Service: [TERMS.md](TERMS.md)
+
 
 
