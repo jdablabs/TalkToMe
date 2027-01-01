@@ -1,5 +1,5 @@
 # Privacy Policy – Talk to Me AAC
-Created by: JDABLABS LLC
+Created by: jdablabs
 
 **Last updated: November 2025**
 
