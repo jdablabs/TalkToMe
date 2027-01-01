@@ -1,5 +1,5 @@
 # Privacy Policy – Talk to Me AAC
-Created by: JDABLABS LLC
+Created by: jdablabs
 
 **Last updated: November 2025**
 
@@ -23,6 +23,8 @@ https://www.paypal.com/donate/?hosted_button_id=G6ECEZHNC4UPW
 Questions? Email: jdablabs@gmail.com
 
 ---
+
+Terms of Service: [TERMS.md](TERMS.md)
 
 
 
